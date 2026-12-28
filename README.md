@@ -44,7 +44,6 @@ python main.py
 
 ### Data Sources
 
-https://www.philatlas.com/barangays.html
 
 https://www.waze.com/live-map/directions/ph/eastern-visayas/pambujan/poblacion-district-8?to=place.ChIJQeBbIU8jCjMRsJyfTWqGmvE
 
