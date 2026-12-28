@@ -44,8 +44,12 @@ python main.py
 
 ### Data Sources
 
-_To be filled in by the team: links or references for the place names and street connections._
 https://www.philatlas.com/barangays.html
+
+https://www.waze.com/live-map/directions/ph/eastern-visayas/pambujan/poblacion-district-8?to=place.ChIJQeBbIU8jCjMRsJyfTWqGmvE
+
+https://mapcarta.com/15737452#google_vignette
+
 
 ## Graph Representation
 
